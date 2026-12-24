@@ -6,7 +6,7 @@ Copy the prompt below into your AI IDE with this repository open. It asks the ID
 You are a senior Expo and React Native engineer. Convert this repository's Nova Calculator web app into a polished, store-ready iOS and Android app using Expo and TypeScript.
 
 SOURCE PROJECT
-- The current web app is index.html, style.css, and script.js at the repository root.
+- In this repository, the current web app is in `nova-calculator/`: `nova-calculator/index.html`, `nova-calculator/style.css`, and `nova-calculator/script.js`. If these files are provided at the repository root in another copy, use the equivalent root files.
 - First inspect these files and preserve the calculator's existing behavior and visual identity: premium dark interface, lavender accent, light/dark themes, arithmetic, percentage, decimal input, sign toggle, delete, clear, keyboard behavior where supported, calculation history, and copy result.
 - Keep the web app working. Put the Expo app in a new `mobile/` directory. Do not replace or break the root web files.
 

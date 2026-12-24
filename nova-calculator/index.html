@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <title>Nova — Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="app-shell">
+    <header class="app-header">
+      <a class="brand" href="#" aria-label="Nova Calculator home"><span class="brand-icon" aria-hidden="true">▦</span><span class="brand-copy"><strong>nova</strong><small>CALCULATOR</small></span></a>
+      <div class="header-actions">
+        <button id="historyToggle" class="icon-button history-trigger" type="button" aria-label="Open calculation history" aria-expanded="false"><span aria-hidden="true">◷</span><span class="history-label">History</span><span id="historyCount" class="count-badge">0</span></button>
+        <button id="themeToggle" class="icon-button theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme"><span class="sun-icon" aria-hidden="true">☼</span><span class="moon-icon" aria-hidden="true">☾</span></button>
+      </div>
+    </header>
+    <main class="main-content">
+      <section class="intro"><div class="eyebrow"><span class="status-dot"></span> YOUR EVERYDAY TOOL</div><h1>Numbers, <span>beautifully.</span></h1><p>A little clarity for the things that add up.</p></section>
+      <section class="calculator" aria-label="Calculator">
+        <div class="calc-topline"><span class="calc-caption">STANDARD</span><span class="live-indicator"><span></span> READY</span></div>
+        <div class="display" aria-live="polite" aria-atomic="true"><div id="expression" class="expression">&nbsp;</div><div class="result-row"><output id="screen" class="screen">0</output><button id="copyButton" class="copy-button" type="button" aria-label="Copy result" title="Copy result">▢</button></div></div>
+        <div class="divider"><span></span><span class="divider-label">QUICK CALCULATE</span><span></span></div>
+        <div class="keypad" aria-label="Calculator keys">
+          <button class="key utility" data-action="clear" aria-label="Clear all">AC</button><button class="key utility" data-action="delete" aria-label="Delete last digit">DEL</button><button class="key utility" data-action="percent" aria-label="Percentage">%</button><button class="key operator" data-operator="÷" aria-label="Divide">÷</button>
+          <button class="key" data-digit="7">7</button><button class="key" data-digit="8">8</button><button class="key" data-digit="9">9</button><button class="key operator" data-operator="×" aria-label="Multiply">×</button>
+          <button class="key" data-digit="4">4</button><button class="key" data-digit="5">5</button><button class="key" data-digit="6">6</button><button class="key operator" data-operator="−" aria-label="Subtract">−</button>
+          <button class="key" data-digit="1">1</button><button class="key" data-digit="2">2</button><button class="key" data-digit="3">3</button><button class="key operator" data-operator="+" aria-label="Add">+</button>
+          <button class="key utility sign" data-action="sign" aria-label="Toggle positive or negative">+/−</button><button class="key" data-digit="0">0</button><button class="key" data-action="decimal" aria-label="Decimal point">.</button><button class="key equals" data-action="equals" aria-label="Equals">=</button>
+        </div>
+        <footer class="calc-footer"><span><kbd>⌨</kbd> Keyboard ready</span><span><i></i> Saved on your device</span></footer>
+      </section>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+    <footer class="page-footer"><span>Made for the moments that add up.</span><span class="footer-mark">N<span>•</span></span></footer>
+  </div>
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="historyPanel" class="history-panel" aria-label="Calculation history" aria-hidden="true" inert>
+    <div class="panel-head"><div><span class="panel-kicker">YOUR WORKSPACE</span><h2>History</h2></div><button id="closeHistory" class="icon-button close-button" type="button" aria-label="Close history">×</button></div>
+    <div class="panel-summary"><span>RECENT CALCULATIONS</span><span id="panelCount">0 ITEMS</span></div>
+    <div id="historyList" class="history-list"></div>
+    <div id="historyEmpty" class="empty-state"><span class="empty-icon">↺</span><strong>No calculations yet</strong><p>Your recent work will appear here.</p></div>
+    <div class="panel-footer"><span class="privacy-note"><span></span> Saved privately on this device</span><button id="clearHistory" class="clear-history" type="button">Clear history</button></div>
+  </aside>
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -22,6 +22,12 @@ Released under the [MIT License](./LICENSE), which permits commercial use and mo
 
 ## Phase 1 status: Core billing and inventory
 
+### Billing table and GST
+
+The cart shows Product, GST, Qty, Single Product Price, Full Products Price and MRP. Edit a product in Inventory to set its GST percentage and MRP per unit. Existing databases are migrated without inventing values for missing fields. Unconfigured values appear as “Not set”. New demo databases contain illustrative rates and prices that must be replaced with the shop’s actual values.
+
+Selling prices are treated as GST inclusive. Each line is rounded to the nearest paisa, discounts are allocated proportionally across lines, and the GST component is calculated from each discounted inclusive amount. Checkout saves the rate, MRP and amounts on the invoice so later product edits do not change past bills. The app does not determine applicable tax rates or configure GST registration details.
+
 Implemented in this phase:
 
 - Point of sale with search by product name, SKU, and barcode; category filters; cart quantity controls; and discounts.

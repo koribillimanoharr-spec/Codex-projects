@@ -6,6 +6,6 @@
   "engines": { "node": ">=22.13.0" },
   "scripts": {
     "start": "node server.mjs",
-    "test": "node work/phase1-smoke.mjs"
+    "test": "node work/phase1-smoke.mjs && node work/billing-test.mjs && node work/migration-test.mjs"
   }
 }

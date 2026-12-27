@@ -1,2 +1,4 @@
 data/
 work/phase1-test.sqlite*
+work/*-test.sqlite*
+work/ui-preview.sqlite*
